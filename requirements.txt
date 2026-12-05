@@ -1,0 +1,5 @@
+cantera>=3.2
+CoolProp>=8.0
+numpy
+scipy
+matplotlib

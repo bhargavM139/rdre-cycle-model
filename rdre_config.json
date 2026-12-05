@@ -1,0 +1,23 @@
+{
+  "propellant": "H2/O2",
+  "design": {
+    "d_o": 0.055,
+    "hub_to_tip": 0.8684,
+    "L_over_d": 1.0,
+    "phi": 1.35,
+    "mdot_flux": 1845.0,
+    "inj_stiffness": 3.0,
+    "turb_stiffness": 1.5,
+    "pump_PR": 170.0,
+    "p_tank": 200000.0,
+    "eta_pump": 1.0,
+    "eta_turb": 1.0,
+    "T_wall": 800.0,
+    "regen_flux_f": 2000.0,
+    "regen_flux_o": 4000.0,
+    "fuel_wall": "inner",
+    "p_exit": 50.0,
+    "p_amb": 50.0,
+    "heat_flux_scale": 1.27
+  }
+}
